@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | AP Signature Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AP Signature</a>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li><li><a href="about.html" class="">Nosotros</a></li><li><a href="services.html" class="">Servicios</a></li><li><a href="destinations.html" class="">Destinos</a></li><li><a href="faq.html" class="">FAQ</a></li><li><a href="contact.html" class="">Contacto</a></li><li><a href="quote.html" class="btn-quote">Cotizar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+        <section class="hero-v3 fade-in">
+            <div class="hero-titles">
+                <div class="hero-script">encuentra tu</div>
+                <div class="hero-main">PRÓXIMO VIAJE</div>
+            </div>
+        </section>
+        
+        <div class="booking-widget-wrapper fade-in">
+            <div class="booking-tabs">
+                <span class="active">Cotización a Medida</span>
+            </div>
+            <form action="quote.html" method="GET" class="booking-widget">
+                <div class="widget-field">
+                    <label>Destino</label>
+                    <input type="text" placeholder="¿A dónde quieres ir?">
+                </div>
+                <div class="widget-field" style="max-width: 200px;">
+                    <label>Fecha de Viaje</label>
+                    <input type="date">
+                </div>
+                <div class="widget-field" style="max-width: 150px;">
+                    <label>Pasajeros</label>
+                    <input type="number" value="2" min="1">
+                </div>
+                <button type="submit" class="widget-btn">COTIZAR AHORA</button>
+            </form>
+        </div>
+        
+        <section class="container grid-2 fade-in" style="margin-top: 3rem;">
+            <div>
+                <h2 style="font-family: var(--font-sans); font-weight: 700; text-transform: uppercase; margin-bottom: 1rem;">Viajes que trascienden el destino</h2>
+                <p style="margin-bottom: 1.5rem;">Como agentes independientes afiliados a la red global de <strong>Evolution Travel</strong>, en AP Signature Travel no vendemos simples boletos. Creamos itinerarios diseñados minuciosamente según tus necesidades, presupuesto y sueños.</p>
+                <p style="margin-bottom: 2rem;">Nuestro mayor diferenciador es la atención personalizada. A diferencia de los buscadores automáticos, nosotros aseguramos que cada detalle, desde tu vuelo hasta el alojamiento y el traslado, esté perfectamente orquestado y respaldado por profesionales de la industria turística.</p>
+                <a href="about.html" class="btn-large" style="background: var(--navy);">Conoce nuestra historia</a>
+            </div>
+            <div style="background: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80') center/cover; height: 450px; border-radius: 5px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);"></div>
+        </section>
+
+        <section class="cta-banner fade-in">
+            <h2>¿Listo para hacer tus maletas?</h2>
+            <p>Deja la planificación en manos de expertos. Nosotros buscamos las mejores tarifas, armamos el itinerario y te damos soporte 24/7 durante tu viaje.</p>
+            <a href="quote.html" class="btn-large">Comenzar mi Cotización</a>
+        </section>
+        
+
+    <footer class="fade-in">
+        <div class="footer-info">
+            <h3>AP Signature Travel</h3>
+            <p>Agentes independientes afiliados al grupo Evolution Travel.<br>Diseñando experiencias globales con atención local y personalizada.</p>
+            <br>
+            <p>Consultas: <a href="mailto:walyalontravel@outlook.com">walyalontravel@outlook.com</a></p>
+            <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
+        </div>
+        <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

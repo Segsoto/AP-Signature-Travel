@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Cotización | AP Signature Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AP Signature</a>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="">Inicio</a></li><li><a href="about.html" class="">Nosotros</a></li><li><a href="services.html" class="">Servicios</a></li><li><a href="destinations.html" class="">Destinos</a></li><li><a href="faq.html" class="">FAQ</a></li><li><a href="contact.html" class="">Contacto</a></li><li><a href="quote.html" class="active btn-quote">Cotizar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+        <div class="page-header fade-in">
+            <span>diseña tu</span>
+            <h1>Experiencia Única</h1>
+        </div>
+        <section class="container fade-in" style="max-width: 900px;">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <p style="font-size: 1.1rem;">Por favor, completa este formulario con los detalles de tu viaje soñado. Como afiliados a Evolution Travel, analizaremos las mejores opciones del mercado y te enviaremos una propuesta personalizada sin compromiso.</p>
+            </div>
+            <div class="form-container">
+                <form action="mailto:walyalontravel@outlook.com" method="post" enctype="text/plain">
+                    <div class="grid-2" style="gap: 2rem;">
+                        <div class="form-group">
+                            <label>Destino Deseado *</label>
+                            <input type="text" class="form-control" name="Destino" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Fechas Aproximadas</label>
+                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027">
+                        </div>
+                    </div>
+                    <div class="grid-2" style="gap: 2rem;">
+                        <div class="form-group">
+                            <label>Cantidad de Viajeros * (Adultos y Niños)</label>
+                            <input type="text" class="form-control" name="Viajeros" required placeholder="Ej. 2 Adultos, 1 Niño">
+                        </div>
+                        <div class="form-group">
+                            <label>Presupuesto Aproximado (USD)</label>
+                            <input type="text" class="form-control" name="Presupuesto" placeholder="Ej. $2000 - $3000 total">
+                        </div>
+                    </div>
+                    <div class="grid-2" style="gap: 2rem;">
+                        <div class="form-group">
+                            <label>Clase de Vuelo Preferida</label>
+                            <select class="form-control" name="Vuelo">
+                                <option>Clase Económica</option>
+                                <option>Premium Economy</option>
+                                <option>Business Class</option>
+                                <option>Primera Clase</option>
+                                <option>No requiero vuelos (Solo Hotel/Tours)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Estilo de Alojamiento</label>
+                            <select class="form-control" name="Alojamiento">
+                                <option>Resort Todo Incluido</option>
+                                <option>Hotel Boutique / Romántico</option>
+                                <option>Hotel 4/5 Estrellas (Céntrico)</option>
+                                <option>Apartamento / Villa Familiar</option>
+                                <option>Crucero</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; background: var(--grey-light); padding: 1rem; border-radius: 3px; border-left: 3px solid var(--accent);">
+                        <input type="checkbox" name="Alquiler_Vehiculo" value="Si" style="width: 20px; height: 20px; cursor: pointer;">
+                        <label style="margin:0; font-weight: 400; cursor: pointer;">Deseo incluir cotización de alquiler de vehículo en el destino.</label>
+                    </div>
+                    <div class="form-group">
+                        <label>Motivo del Viaje y Detalles Adicionales</label>
+                        <textarea class="form-control" name="Comentarios" placeholder="Cuéntanos más: ¿Es una luna de miel, aniversario, viaje de descanso o aventura? ¿Tienen alguna restricción alimenticia o requerimiento especial de movilidad?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">ENVIAR SOLICITUD DE COTIZACIÓN</button>
+                </form>
+            </div>
+        </section>
+        
+
+    <footer class="fade-in">
+        <div class="footer-info">
+            <h3>AP Signature Travel</h3>
+            <p>Agentes independientes afiliados al grupo Evolution Travel.<br>Diseñando experiencias globales con atención local y personalizada.</p>
+            <br>
+            <p>Consultas: <a href="mailto:walyalontravel@outlook.com">walyalontravel@outlook.com</a></p>
+            <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
+        </div>
+        <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
