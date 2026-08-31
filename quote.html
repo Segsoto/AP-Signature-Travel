@@ -11,16 +11,17 @@
 </head>
 <body>
     <header>
-        <a href="index.html" class="logo">AP Signature</a>
+        <a href="index.html" class="logo"><img src="img/logo1.jpg" alt="AP Signature Travel"></a>
         <div class="menu-toggle" id="mobile-menu">
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </div>
-        <nav>
+        <nav style="display: flex; align-items: center;">
             <ul>
                 <li><a href="index.html" class="">Inicio</a></li><li><a href="about.html" class="">Nosotros</a></li><li><a href="services.html" class="">Servicios</a></li><li><a href="destinations.html" class="">Destinos</a></li><li><a href="faq.html" class="">FAQ</a></li><li><a href="contact.html" class="">Contacto</a></li><li><a href="quote.html" class="active btn-quote">Cotizar</a></li>
             </ul>
+            <div style="margin-left: 1rem;"><a href="quote-en.html" style="font-size: 0.8rem; border: 1px solid var(--navy); padding: 3px 8px; border-radius: 3px; font-weight:bold;">EN</a></div>
         </nav>
     </header>
 
@@ -34,15 +35,15 @@
                 <p style="font-size: 1.1rem;">Por favor, completa este formulario con los detalles de tu viaje soñado. Como afiliados a Evolution Travel, analizaremos las mejores opciones del mercado y te enviaremos una propuesta personalizada sin compromiso.</p>
             </div>
             <div class="form-container">
-                <form action="mailto:walyalontravel@outlook.com" method="post" enctype="text/plain">
+                <form action="mailto:walyalontravel@outlook.com" method="post" enctype="multipart/form-data">
                     <div class="grid-2" style="gap: 2rem;">
                         <div class="form-group">
                             <label>Destino Deseado *</label>
                             <input type="text" class="form-control" name="Destino" required>
                         </div>
                         <div class="form-group">
-                            <label>Fechas Aproximadas</label>
-                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027">
+                            <label>Fechas Aproximadas *</label>
+                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027" required>
                         </div>
                     </div>
                     <div class="grid-2" style="gap: 2rem;">
@@ -57,7 +58,7 @@
                     </div>
                     <div class="grid-2" style="gap: 2rem;">
                         <div class="form-group">
-                            <label>Clase de Vuelo Preferida</label>
+                            <label>Preferencias de Vuelo</label>
                             <select class="form-control" name="Vuelo">
                                 <option>Clase Económica</option>
                                 <option>Premium Economy</option>
@@ -67,7 +68,7 @@
                             </select>
                         </div>
                         <div class="form-group">
-                            <label>Estilo de Alojamiento</label>
+                            <label>Preferencias de Hotel / Alojamiento</label>
                             <select class="form-control" name="Alojamiento">
                                 <option>Resort Todo Incluido</option>
                                 <option>Hotel Boutique / Romántico</option>
@@ -77,10 +78,16 @@
                             </select>
                         </div>
                     </div>
-                    <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; background: var(--grey-light); padding: 1rem; border-radius: 3px; border-left: 3px solid var(--accent);">
+                    <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; background: var(--white); padding: 1rem; border-radius: 3px; border-left: 3px solid var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
                         <input type="checkbox" name="Alquiler_Vehiculo" value="Si" style="width: 20px; height: 20px; cursor: pointer;">
-                        <label style="margin:0; font-weight: 400; cursor: pointer;">Deseo incluir cotización de alquiler de vehículo en el destino.</label>
+                        <label style="margin:0; font-weight: 600; cursor: pointer;">Deseo incluir cotización de alquiler de vehículo en el destino.</label>
                     </div>
+                    
+                    <div class="form-group">
+                        <label>Adjuntar imágenes o documentos de referencia</label>
+                        <input type="file" class="form-control" name="ArchivoAdjunto" accept="image/*,.pdf,.doc,.docx" style="background: var(--white); padding: 0.5rem;">
+                    </div>
+                    
                     <div class="form-group">
                         <label>Motivo del Viaje y Detalles Adicionales</label>
                         <textarea class="form-control" name="Comentarios" placeholder="Cuéntanos más: ¿Es una luna de miel, aniversario, viaje de descanso o aventura? ¿Tienen alguna restricción alimenticia o requerimiento especial de movilidad?"></textarea>
@@ -89,7 +96,6 @@
                 </form>
             </div>
         </section>
-        
 
     <footer class="fade-in">
         <div class="footer-info">
@@ -100,7 +106,15 @@
             <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
         </div>
         <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
+        <div class="legal-links">
+            <a href="#">Política de Privacidad</a> | 
+            <a href="#">Términos y Condiciones</a> | 
+            <a href="#">Aviso Legal</a>
+        </div>
     </footer>
+    <a href="https://wa.me/50672289170" class="whatsapp-float" target="_blank" title="WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
     <script src="script.js"></script>
 </body>
 </html>
