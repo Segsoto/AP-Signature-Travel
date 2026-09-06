@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Solicitar Cotización | AP Signature Travel</title>
+    <title>Cotización de Viaje Personalizado | AP Signature Travel</title>
+    <meta name="description" content="Solicita una cotización de viaje personalizada: indica destino, fechas, presupuesto y preferencias para recibir una propuesta sin compromiso.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://www.apsignaturetravel.com/quote.html">
+    <link rel="alternate" hreflang="es" href="https://www.apsignaturetravel.com/quote.html"><link rel="alternate" hreflang="en" href="https://www.apsignaturetravel.com/quote-en.html"><link rel="alternate" hreflang="x-default" href="https://www.apsignaturetravel.com/quote.html">
+    <meta property="og:type" content="website"><meta property="og:site_name" content="AP Signature Travel"><meta property="og:locale" content="es_CR"><meta property="og:title" content="Solicita tu cotización de viaje"><meta property="og:description" content="Cuéntanos cómo quieres viajar y diseñaremos una propuesta a tu medida."><meta property="og:url" content="https://www.apsignaturetravel.com/quote.html"><meta property="og:image" content="https://www.apsignaturetravel.com/img/logo1.jpg">
+    <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Cotización de viaje personalizada"><meta name="twitter:description" content="Completa el formulario y recibe opciones diseñadas para ti.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
@@ -35,26 +41,34 @@
                 <p style="font-size: 1.1rem;">Por favor, completa este formulario con los detalles de tu viaje soñado. Como afiliados a Evolution Travel, analizaremos las mejores opciones del mercado y te enviaremos una propuesta personalizada sin compromiso.</p>
             </div>
             <div class="form-container">
-                <form action="mailto:walyalontravel@outlook.com" method="post" enctype="multipart/form-data">
+                <form class="quote-form" action="https://formsubmit.co/ap.signature.travel@outlook.com" method="post" enctype="multipart/form-data" novalidate>
+                    <input type="hidden" name="_subject" value="Nueva solicitud de cotización | AP Signature Travel">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_next" value="https://www.apsignaturetravel.com/quote.html?enviado=1">
+                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
                     <div class="grid-2" style="gap: 2rem;">
                         <div class="form-group">
                             <label>Destino Deseado *</label>
-                            <input type="text" class="form-control" name="Destino" required>
+                            <input type="text" class="form-control" name="Destino" required minlength="2" maxlength="100" autocomplete="country-name">
                         </div>
                         <div class="form-group">
                             <label>Fechas Aproximadas *</label>
-                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027" required>
+                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027" required minlength="4" maxlength="80">
                         </div>
                     </div>
                     <div class="grid-2" style="gap: 2rem;">
                         <div class="form-group">
                             <label>Cantidad de Viajeros * (Adultos y Niños)</label>
-                            <input type="text" class="form-control" name="Viajeros" required placeholder="Ej. 2 Adultos, 1 Niño">
+                            <input type="number" class="form-control" name="Viajeros" required min="1" max="30" placeholder="Ej. 2" inputmode="numeric">
                         </div>
                         <div class="form-group">
                             <label>Presupuesto Aproximado (USD)</label>
                             <input type="text" class="form-control" name="Presupuesto" placeholder="Ej. $2000 - $3000 total">
                         </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo para recibir la propuesta *</label>
+                        <input id="email" type="email" class="form-control" name="Correo" required maxlength="160" autocomplete="email" placeholder="tu-correo@ejemplo.com">
                     </div>
                     <div class="grid-2" style="gap: 2rem;">
                         <div class="form-group">
@@ -102,7 +116,7 @@
             <h3>AP Signature Travel</h3>
             <p>Agentes independientes afiliados al grupo Evolution Travel.<br>Diseñando experiencias globales con atención local y personalizada.</p>
             <br>
-            <p>Consultas: <a href="mailto:walyalontravel@outlook.com">walyalontravel@outlook.com</a></p>
+            <p>Consultas: <a href="mailto:ap.signature.travel@outlook.com">ap.signature.travel@outlook.com</a></p>
             <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
         </div>
         <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
