@@ -1,134 +1,317 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cotización de Viaje Personalizado | AP Signature Travel</title>
-    <meta name="description" content="Solicita una cotización de viaje personalizada: indica destino, fechas, presupuesto y preferencias para recibir una propuesta sin compromiso.">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://www.apsignaturetravel.com/quote.html">
-    <link rel="alternate" hreflang="es" href="https://www.apsignaturetravel.com/quote.html"><link rel="alternate" hreflang="en" href="https://www.apsignaturetravel.com/quote-en.html"><link rel="alternate" hreflang="x-default" href="https://www.apsignaturetravel.com/quote.html">
-    <meta property="og:type" content="website"><meta property="og:site_name" content="AP Signature Travel"><meta property="og:locale" content="es_CR"><meta property="og:title" content="Solicita tu cotización de viaje"><meta property="og:description" content="Cuéntanos cómo quieres viajar y diseñaremos una propuesta a tu medida."><meta property="og:url" content="https://www.apsignaturetravel.com/quote.html"><meta property="og:image" content="https://www.apsignaturetravel.com/img/logo1.jpg">
-    <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Cotización de viaje personalizada"><meta name="twitter:description" content="Completa el formulario y recibe opciones diseñadas para ti.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <a href="index.html" class="logo"><img src="img/logo1.jpg" alt="AP Signature Travel"></a>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+    <meta
+      name="description"
+      content="Solicita una cotización de viaje personalizada: indica destino, fechas, presupuesto y preferencias para recibir una propuesta sin compromiso."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://www.apsignaturetravel.com/quote.html" />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://www.apsignaturetravel.com/quote.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://www.apsignaturetravel.com/quote-en.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://www.apsignaturetravel.com/quote.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AP Signature Travel" />
+    <meta property="og:locale" content="es_CR" />
+    <meta property="og:title" content="Solicita tu cotización de viaje" />
+    <meta
+      property="og:description"
+      content="Cuéntanos cómo quieres viajar y diseñaremos una propuesta a tu medida."
+    />
+    <meta
+      property="og:url"
+      content="https://www.apsignaturetravel.com/quote.html"
+    />
+    <meta
+      property="og:image"
+      content="https://www.apsignaturetravel.com/img/logo1.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Cotización de viaje personalizada" />
+    <meta
+      name="twitter:description"
+      content="Completa el formulario y recibe opciones diseñadas para ti."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="preserved-content.css" />
+  </head>
+  <body class="quote-page content-preserved">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <a href="index.html" class="brand logo"
+        ><img src="img/logo1.jpg" alt="AP Signature Travel"
+      /></a>
+      <button
+        class="menu-toggle"
+        id="mobile-menu"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        aria-label="Abrir menú"
+      >
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" class="">Inicio</a></li>
+          <li><a href="about.html" class="">Nosotros</a></li>
+          <li><a href="services.html" class="">Servicios</a></li>
+          <li><a href="destinations.html" class="">Destinos</a></li>
+          <li><a href="faq.html" class="">FAQ</a></li>
+          <li><a href="contact.html" class="">Contacto</a></li>
+          <li>
+            <a
+              href="quote.html"
+              class="active btn-quote button button-small"
+              aria-current="page"
+              >Cotizar</a
+            >
+          </li>
+        </ul>
+        <div class="language-switch">
+          <a class="language" href="quote-en.html">EN</a>
         </div>
-        <nav style="display: flex; align-items: center;">
-            <ul>
-                <li><a href="index.html" class="">Inicio</a></li><li><a href="about.html" class="">Nosotros</a></li><li><a href="services.html" class="">Servicios</a></li><li><a href="destinations.html" class="">Destinos</a></li><li><a href="faq.html" class="">FAQ</a></li><li><a href="contact.html" class="">Contacto</a></li><li><a href="quote.html" class="active btn-quote">Cotizar</a></li>
-            </ul>
-            <div style="margin-left: 1rem;"><a href="quote-en.html" style="font-size: 0.8rem; border: 1px solid var(--navy); padding: 3px 8px; border-radius: 3px; font-weight:bold;">EN</a></div>
-        </nav>
+      </nav>
     </header>
-
-    
-        <div class="page-header fade-in">
-            <span>diseña tu</span>
-            <h1>Experiencia Única</h1>
+    <main id="main" class="preserved-main">
+      <div class="page-header fade-in">
+        <span>diseña tu</span>
+        <h1>Experiencia Única</h1>
+      </div>
+      <section class="container fade-in">
+        <div>
+          <p>
+            Por favor, completa este formulario con los detalles de tu viaje
+            soñado. Como afiliados a Evolution Travel, analizaremos las mejores
+            opciones del mercado y te enviaremos una propuesta personalizada sin
+            compromiso.
+          </p>
         </div>
-        <section class="container fade-in" style="max-width: 900px;">
-            <div style="text-align: center; margin-bottom: 3rem;">
-                <p style="font-size: 1.1rem;">Por favor, completa este formulario con los detalles de tu viaje soñado. Como afiliados a Evolution Travel, analizaremos las mejores opciones del mercado y te enviaremos una propuesta personalizada sin compromiso.</p>
+        <div class="form-container">
+          <form
+            class="quote-form"
+            action="https://formsubmit.co/ap.signature.travel@outlook.com"
+            method="post"
+            enctype="multipart/form-data"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="Nueva solicitud de cotización | AP Signature Travel"
+            />
+            <input type="hidden" name="_template" value="table" />
+            <input
+              type="hidden"
+              name="_next"
+              value="https://www.apsignaturetravel.com/quote.html?enviado=1"
+            />
+            <input
+              type="text"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              class="honeypot"
+              aria-hidden="true"
+            />
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="destination">Destino Deseado *</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Destino"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                  autocomplete="country-name"
+                  id="destination"
+                />
+              </div>
+              <div class="form-group">
+                <label for="date">Fechas Aproximadas *</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Fechas"
+                  placeholder="Ej. Mediados de Julio 2027"
+                  required
+                  minlength="4"
+                  maxlength="80"
+                  id="date"
+                />
+              </div>
             </div>
-            <div class="form-container">
-                <form class="quote-form" action="https://formsubmit.co/ap.signature.travel@outlook.com" method="post" enctype="multipart/form-data" novalidate>
-                    <input type="hidden" name="_subject" value="Nueva solicitud de cotización | AP Signature Travel">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_next" value="https://www.apsignaturetravel.com/quote.html?enviado=1">
-                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Destino Deseado *</label>
-                            <input type="text" class="form-control" name="Destino" required minlength="2" maxlength="100" autocomplete="country-name">
-                        </div>
-                        <div class="form-group">
-                            <label>Fechas Aproximadas *</label>
-                            <input type="text" class="form-control" name="Fechas" placeholder="Ej. Mediados de Julio 2027" required minlength="4" maxlength="80">
-                        </div>
-                    </div>
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Cantidad de Viajeros * (Adultos y Niños)</label>
-                            <input type="number" class="form-control" name="Viajeros" required min="1" max="30" placeholder="Ej. 2" inputmode="numeric">
-                        </div>
-                        <div class="form-group">
-                            <label>Presupuesto Aproximado (USD)</label>
-                            <input type="text" class="form-control" name="Presupuesto" placeholder="Ej. $2000 - $3000 total">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Correo para recibir la propuesta *</label>
-                        <input id="email" type="email" class="form-control" name="Correo" required maxlength="160" autocomplete="email" placeholder="tu-correo@ejemplo.com">
-                    </div>
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Preferencias de Vuelo</label>
-                            <select class="form-control" name="Vuelo">
-                                <option>Clase Económica</option>
-                                <option>Premium Economy</option>
-                                <option>Business Class</option>
-                                <option>Primera Clase</option>
-                                <option>No requiero vuelos (Solo Hotel/Tours)</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label>Preferencias de Hotel / Alojamiento</label>
-                            <select class="form-control" name="Alojamiento">
-                                <option>Resort Todo Incluido</option>
-                                <option>Hotel Boutique / Romántico</option>
-                                <option>Hotel 4/5 Estrellas (Céntrico)</option>
-                                <option>Apartamento / Villa Familiar</option>
-                                <option>Crucero</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; background: var(--white); padding: 1rem; border-radius: 3px; border-left: 3px solid var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
-                        <input type="checkbox" name="Alquiler_Vehiculo" value="Si" style="width: 20px; height: 20px; cursor: pointer;">
-                        <label style="margin:0; font-weight: 600; cursor: pointer;">Deseo incluir cotización de alquiler de vehículo en el destino.</label>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label>Adjuntar imágenes o documentos de referencia</label>
-                        <input type="file" class="form-control" name="ArchivoAdjunto" accept="image/*,.pdf,.doc,.docx" style="background: var(--white); padding: 0.5rem;">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label>Motivo del Viaje y Detalles Adicionales</label>
-                        <textarea class="form-control" name="Comentarios" placeholder="Cuéntanos más: ¿Es una luna de miel, aniversario, viaje de descanso o aventura? ¿Tienen alguna restricción alimenticia o requerimiento especial de movilidad?"></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">ENVIAR SOLICITUD DE COTIZACIÓN</button>
-                </form>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="travelers"
+                  >Cantidad de Viajeros * (Adultos y Niños)</label
+                ><input
+                  type="number"
+                  class="form-control"
+                  name="Viajeros"
+                  required
+                  min="1"
+                  max="30"
+                  placeholder="Ej. 2"
+                  inputmode="numeric"
+                  id="travelers"
+                />
+              </div>
+              <div class="form-group">
+                <label for="budget">Presupuesto Aproximado (USD)</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Presupuesto"
+                  placeholder="Ej. $2000 - $3000 total"
+                  id="budget"
+                />
+              </div>
             </div>
-        </section>
+            <div class="form-group">
+              <label for="email">Correo para recibir la propuesta *</label
+              ><input
+                id="email"
+                type="email"
+                class="form-control"
+                name="Correo"
+                required
+                maxlength="160"
+                autocomplete="email"
+                placeholder="tu-correo@ejemplo.com"
+              />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="flight">Preferencias de Vuelo</label
+                ><select class="form-control" name="Vuelo" id="flight">
+                  <option>Clase Económica</option>
+                  <option>Premium Economy</option>
+                  <option>Business Class</option>
+                  <option>Primera Clase</option>
+                  <option>No requiero vuelos (Solo Hotel/Tours)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="accommodation"
+                  >Preferencias de Hotel / Alojamiento</label
+                ><select
+                  class="form-control"
+                  name="Alojamiento"
+                  id="accommodation"
+                >
+                  <option>Resort Todo Incluido</option>
+                  <option>Hotel Boutique / Romántico</option>
+                  <option>Hotel 4/5 Estrellas (Céntrico)</option>
+                  <option>Apartamento / Villa Familiar</option>
+                  <option>Crucero</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group checkbox-group">
+              <input
+                type="checkbox"
+                name="Alquiler_Vehiculo"
+                value="Si"
+                id="car-rental"
+              /><label for="car-rental"
+                >Deseo incluir cotización de alquiler de vehículo en el
+                destino.</label
+              >
+            </div>
 
-    <footer class="fade-in">
-        <div class="footer-info">
-            <h3>AP Signature Travel</h3>
-            <p>Agentes independientes afiliados al grupo Evolution Travel.<br>Diseñando experiencias globales con atención local y personalizada.</p>
-            <br>
-            <p>Consultas: <a href="mailto:ap.signature.travel@outlook.com">ap.signature.travel@outlook.com</a></p>
-            <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
+            <div class="form-group">
+              <label for="attachment"
+                >Adjuntar imágenes o documentos de referencia</label
+              ><input
+                type="file"
+                class="form-control"
+                name="ArchivoAdjunto"
+                accept="image/*,.pdf,.doc,.docx"
+                id="attachment"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="comments"
+                >Motivo del Viaje y Detalles Adicionales</label
+              ><textarea
+                class="form-control"
+                name="Comentarios"
+                placeholder="Cuéntanos más: ¿Es una luna de miel, aniversario, viaje de descanso o aventura? ¿Tienen alguna restricción alimenticia o requerimiento especial de movilidad?"
+                id="comments"
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              ENVIAR SOLICITUD DE COTIZACIÓN
+            </button>
+          </form>
         </div>
-        <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
-        <div class="legal-links">
-            <a href="#">Política de Privacidad</a> | 
-            <a href="#">Términos y Condiciones</a> | 
-            <a href="#">Aviso Legal</a>
-        </div>
+      </section>
+    </main>
+    <footer class="site-footer preserved-footer fade-in">
+      <div class="footer-info">
+        <h3>AP Signature Travel</h3>
+        <p>
+          Agentes independientes afiliados al grupo Evolution Travel.<br />Diseñando
+          experiencias globales con atención local y personalizada.
+        </p>
+        <br />
+        <p>
+          Consultas:
+          <a href="mailto:ap.signature.travel@outlook.com"
+            >ap.signature.travel@outlook.com</a
+          >
+        </p>
+        <p>
+          WhatsApp:
+          <a
+            href="https://wa.me/50672289170"
+            target="_blank"
+            rel="noopener noreferrer"
+            >+506 7228-9170</a
+          >
+        </p>
+      </div>
+      <p>&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
+      <div class="legal-links">
+        <a href="#">Política de Privacidad</a> |
+        <a href="#">Términos y Condiciones</a> |
+        <a href="#">Aviso Legal</a>
+      </div>
     </footer>
-    <a href="https://wa.me/50672289170" class="whatsapp-float" target="_blank" title="WhatsApp">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    <a
+      href="https://wa.me/50672289170"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="WhatsApp"
+    >
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+      />
     </a>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

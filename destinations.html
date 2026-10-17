@@ -1,71 +1,254 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Destinos de Viaje: Caribe, Europa y Más | AP Signature Travel</title>
-    <meta name="description" content="Explora destinos en el Caribe, Europa, Estados Unidos, México y Sudamérica. AP Signature Travel diseña tu itinerario personalizado.">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://www.apsignaturetravel.com/destinations.html">
-    <link rel="alternate" hreflang="es" href="https://www.apsignaturetravel.com/destinations.html"><link rel="alternate" hreflang="en" href="https://www.apsignaturetravel.com/destinations-en.html"><link rel="alternate" hreflang="x-default" href="https://www.apsignaturetravel.com/destinations.html">
-    <meta property="og:type" content="website"><meta property="og:site_name" content="AP Signature Travel"><meta property="og:locale" content="es_CR"><meta property="og:title" content="Destinos de viaje personalizados"><meta property="og:description" content="Caribe, Europa, México, Estados Unidos y Sudamérica: planifica tu próximo viaje."><meta property="og:url" content="https://www.apsignaturetravel.com/destinations.html"><meta property="og:image" content="https://www.apsignaturetravel.com/img/logo1.jpg">
-    <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Destinos de viaje personalizados"><meta name="twitter:description" content="Descubre los destinos que podemos diseñar para ti.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <a href="index.html" class="logo"><img src="img/logo1.jpg" alt="AP Signature Travel"></a>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+    <meta
+      name="description"
+      content="Explora destinos en el Caribe, Europa, Estados Unidos, México y Sudamérica. AP Signature Travel diseña tu itinerario personalizado."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://www.apsignaturetravel.com/destinations.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://www.apsignaturetravel.com/destinations.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://www.apsignaturetravel.com/destinations-en.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://www.apsignaturetravel.com/destinations.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AP Signature Travel" />
+    <meta property="og:locale" content="es_CR" />
+    <meta property="og:title" content="Destinos de viaje personalizados" />
+    <meta
+      property="og:description"
+      content="Caribe, Europa, México, Estados Unidos y Sudamérica: planifica tu próximo viaje."
+    />
+    <meta
+      property="og:url"
+      content="https://www.apsignaturetravel.com/destinations.html"
+    />
+    <meta
+      property="og:image"
+      content="https://www.apsignaturetravel.com/img/logo1.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Destinos de viaje personalizados" />
+    <meta
+      name="twitter:description"
+      content="Descubre los destinos que podemos diseñar para ti."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="preserved-content.css" />
+  </head>
+  <body class="destinations-page content-preserved">
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header">
+      <a href="index.html" class="brand logo"
+        ><img src="img/logo1.jpg" alt="AP Signature Travel"
+      /></a>
+      <button
+        class="menu-toggle"
+        id="mobile-menu"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        aria-label="Abrir menú"
+      >
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" class="">Inicio</a></li>
+          <li><a href="about.html" class="">Nosotros</a></li>
+          <li><a href="services.html" class="">Servicios</a></li>
+          <li>
+            <a href="destinations.html" class="active" aria-current="page"
+              >Destinos</a
+            >
+          </li>
+          <li><a href="faq.html" class="">FAQ</a></li>
+          <li><a href="contact.html" class="">Contacto</a></li>
+          <li>
+            <a href="quote.html" class="btn-quote button button-small"
+              >Cotizar</a
+            >
+          </li>
+        </ul>
+        <div class="language-switch">
+          <a class="language" href="destinations-en.html">EN</a>
         </div>
-        <nav style="display: flex; align-items: center;">
-            <ul>
-                <li><a href="index.html" class="">Inicio</a></li><li><a href="about.html" class="">Nosotros</a></li><li><a href="services.html" class="">Servicios</a></li><li><a href="destinations.html" class="active">Destinos</a></li><li><a href="faq.html" class="">FAQ</a></li><li><a href="contact.html" class="">Contacto</a></li><li><a href="quote.html" class="btn-quote">Cotizar</a></li>
-            </ul>
-            <div style="margin-left: 1rem;"><a href="destinations-en.html" style="font-size: 0.8rem; border: 1px solid var(--navy); padding: 3px 8px; border-radius: 3px; font-weight:bold;">EN</a></div>
-        </nav>
+      </nav>
     </header>
-
-    
-        <div class="page-header fade-in">
-            <span>explora</span>
-            <h1>Destinos Globales</h1>
+    <main id="main" class="preserved-main">
+      <div class="page-header fade-in">
+        <span>explora</span>
+        <h1>Destinos Globales</h1>
+      </div>
+      <section class="container grid-3">
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Caribe"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Caribe</h3>
+            <p>
+              Aguas cristalinas y arena blanca. Paquetes especiales para Punta
+              Cana, Bahamas, Aruba, Jamaica y las Islas Vírgenes.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
         </div>
-        <section class="container grid-3">
-            <div class="card fade-in"><div class="card-img"><img src="https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Caribe"></div><div class="card-content"><h3>Caribe</h3><p>Aguas cristalinas y arena blanca. Paquetes especiales para Punta Cana, Bahamas, Aruba, Jamaica y las Islas Vírgenes.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-            <div class="card fade-in" style="transition-delay: 0.1s;"><div class="card-img"><img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Europa"></div><div class="card-content"><h3>Europa</h3><p>Circuitos románticos por París, historia viva en Roma, viajes en tren por Madrid o cruceros por las Islas Griegas.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-            <div class="card fade-in" style="transition-delay: 0.2s;"><div class="card-img"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="USA"></div><div class="card-content"><h3>Estados Unidos</h3><p>La magia de los parques temáticos en Orlando, el bullicio de Nueva York, las luces de Las Vegas y mucho más.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-            <div class="card fade-in"><div class="card-img"><img src="https://images.unsplash.com/photo-1502920514313-52581002a659?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cruceros"></div><div class="card-content"><h3>Cruceros</h3><p>Rutas espectaculares por el Caribe, el Mediterráneo o Alaska a bordo de las mejores navieras de lujo y familiares.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-            <div class="card fade-in" style="transition-delay: 0.1s;"><div class="card-img"><img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="México"></div><div class="card-content"><h3>México</h3><p>Cultura vibrante y playas increíbles. Resorts en Cancún, Riviera Maya, Los Cabos o recorridos por Ciudad de México.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-            <div class="card fade-in" style="transition-delay: 0.2s;"><div class="card-img"><img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sudamérica"></div><div class="card-content"><h3>Sudamérica</h3><p>La majestuosidad de Machu Picchu en Perú, la energía de Colombia, o los encantos de la Patagonia Argentina.</p><a href="quote.html" class="card-link">Planear viaje &rarr;</a></div></div>
-        </section>
-        <div class="container text-center fade-in" style="padding-top: 0; text-align: center;">
-            <a href="quote.html" class="btn-large">¿No ves tu destino? Cotízalo aquí</a>
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Europa"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Europa</h3>
+            <p>
+              Circuitos románticos por París, historia viva en Roma, viajes en
+              tren por Madrid o cruceros por las Islas Griegas.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
         </div>
-
-    <footer class="fade-in">
-        <div class="footer-info">
-            <h3>AP Signature Travel</h3>
-            <p>Agentes independientes afiliados al grupo Evolution Travel.<br>Diseñando experiencias globales con atención local y personalizada.</p>
-            <br>
-            <p>Consultas: <a href="mailto:ap.signature.travel@outlook.com">ap.signature.travel@outlook.com</a></p>
-            <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="USA"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Estados Unidos</h3>
+            <p>
+              La magia de los parques temáticos en Orlando, el bullicio de Nueva
+              York, las luces de Las Vegas y mucho más.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
         </div>
-        <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
-        <div class="legal-links">
-            <a href="#">Política de Privacidad</a> | 
-            <a href="#">Términos y Condiciones</a> | 
-            <a href="#">Aviso Legal</a>
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1502920514313-52581002a659?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Cruceros"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Cruceros</h3>
+            <p>
+              Rutas espectaculares por el Caribe, el Mediterráneo o Alaska a
+              bordo de las mejores navieras de lujo y familiares.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
         </div>
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="México"
+            />
+          </div>
+          <div class="card-content">
+            <h3>México</h3>
+            <p>
+              Cultura vibrante y playas increíbles. Resorts en Cancún, Riviera
+              Maya, Los Cabos o recorridos por Ciudad de México.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <div class="card-img">
+            <img
+              src="https://images.unsplash.com/photo-1526392060635-9d6019884377?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Sudamérica"
+            />
+          </div>
+          <div class="card-content">
+            <h3>Sudamérica</h3>
+            <p>
+              La majestuosidad de Machu Picchu en Perú, la energía de Colombia,
+              o los encantos de la Patagonia Argentina.
+            </p>
+            <a href="quote.html" class="card-link">Planear viaje &rarr;</a>
+          </div>
+        </div>
+      </section>
+      <div class="container text-center fade-in">
+        <a href="quote.html" class="btn-large"
+          >¿No ves tu destino? Cotízalo aquí</a
+        >
+      </div>
+    </main>
+    <footer class="site-footer preserved-footer fade-in">
+      <div class="footer-info">
+        <h3>AP Signature Travel</h3>
+        <p>
+          Agentes independientes afiliados al grupo Evolution Travel.<br />Diseñando
+          experiencias globales con atención local y personalizada.
+        </p>
+        <br />
+        <p>
+          Consultas:
+          <a href="mailto:ap.signature.travel@outlook.com"
+            >ap.signature.travel@outlook.com</a
+          >
+        </p>
+        <p>
+          WhatsApp:
+          <a
+            href="https://wa.me/50672289170"
+            target="_blank"
+            rel="noopener noreferrer"
+            >+506 7228-9170</a
+          >
+        </p>
+      </div>
+      <p>&copy; 2026 AP Signature Travel. Todos los derechos reservados.</p>
+      <div class="legal-links">
+        <a href="#">Política de Privacidad</a> |
+        <a href="#">Términos y Condiciones</a> |
+        <a href="#">Aviso Legal</a>
+      </div>
     </footer>
-    <a href="https://wa.me/50672289170" class="whatsapp-float" target="_blank" title="WhatsApp">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    <a
+      href="https://wa.me/50672289170"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="WhatsApp"
+    >
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+      />
     </a>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

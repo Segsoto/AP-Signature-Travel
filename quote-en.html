@@ -1,134 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Personalized Travel Quote | AP Signature Travel</title>
-    <meta name="description" content="Request a personalized travel quote: share your destination, dates, budget and preferences to receive a no-obligation proposal.">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://www.apsignaturetravel.com/quote-en.html">
-    <link rel="alternate" hreflang="es" href="https://www.apsignaturetravel.com/quote.html"><link rel="alternate" hreflang="en" href="https://www.apsignaturetravel.com/quote-en.html"><link rel="alternate" hreflang="x-default" href="https://www.apsignaturetravel.com/quote.html">
-    <meta property="og:type" content="website"><meta property="og:site_name" content="AP Signature Travel"><meta property="og:locale" content="en_US"><meta property="og:title" content="Request a personalized travel quote"><meta property="og:description" content="Tell us how you want to travel and we will design a tailored proposal."><meta property="og:url" content="https://www.apsignaturetravel.com/quote-en.html"><meta property="og:image" content="https://www.apsignaturetravel.com/img/logo1.jpg">
-    <meta name="twitter:card" content="summary"><meta name="twitter:title" content="Personalized travel quote"><meta name="twitter:description" content="Complete the form and receive options designed around your trip.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <a href="index-en.html" class="logo"><img src="img/logo1.jpg" alt="AP Signature Travel"></a>
-        <div class="menu-toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
+    <meta
+      name="description"
+      content="Request a personalized travel quote: share your destination, dates, budget and preferences to receive a no-obligation proposal."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link
+      rel="canonical"
+      href="https://www.apsignaturetravel.com/quote-en.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="es"
+      href="https://www.apsignaturetravel.com/quote.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://www.apsignaturetravel.com/quote-en.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://www.apsignaturetravel.com/quote.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AP Signature Travel" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Request a personalized travel quote" />
+    <meta
+      property="og:description"
+      content="Tell us how you want to travel and we will design a tailored proposal."
+    />
+    <meta
+      property="og:url"
+      content="https://www.apsignaturetravel.com/quote-en.html"
+    />
+    <meta
+      property="og:image"
+      content="https://www.apsignaturetravel.com/img/logo1.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Personalized travel quote" />
+    <meta
+      name="twitter:description"
+      content="Complete the form and receive options designed around your trip."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="preserved-content.css" />
+  </head>
+  <body class="quote-page content-preserved">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a href="index-en.html" class="brand logo"
+        ><img src="img/logo1.jpg" alt="AP Signature Travel"
+      /></a>
+      <button
+        class="menu-toggle"
+        id="mobile-menu"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        aria-label="Open menu"
+      >
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index-en.html" class="">Home</a></li>
+          <li><a href="about-en.html" class="">About Us</a></li>
+          <li><a href="services-en.html" class="">Services</a></li>
+          <li><a href="destinations-en.html" class="">Destinations</a></li>
+          <li><a href="faq-en.html" class="">FAQ</a></li>
+          <li><a href="contact-en.html" class="">Contact</a></li>
+          <li>
+            <a
+              href="quote-en.html"
+              class="active btn-quote button button-small"
+              aria-current="page"
+              >Get a Quote</a
+            >
+          </li>
+        </ul>
+        <div class="language-switch">
+          <a class="language" href="quote.html">ES</a>
         </div>
-        <nav style="display: flex; align-items: center;">
-            <ul>
-                <li><a href="index-en.html" class="">Home</a></li><li><a href="about-en.html" class="">About Us</a></li><li><a href="services-en.html" class="">Services</a></li><li><a href="destinations-en.html" class="">Destinations</a></li><li><a href="faq-en.html" class="">FAQ</a></li><li><a href="contact-en.html" class="">Contact</a></li><li><a href="quote-en.html" class="active btn-quote">Get a Quote</a></li>
-            </ul>
-            <div style="margin-left: 1rem;"><a href="quote.html" style="font-size: 0.8rem; border: 1px solid var(--navy); padding: 3px 8px; border-radius: 3px; font-weight:bold;">ES</a></div>
-        </nav>
+      </nav>
     </header>
-
-    
-        <div class="page-header fade-in">
-            <span>design your</span>
-            <h1>Unique Experience</h1>
+    <main id="main" class="preserved-main">
+      <div class="page-header fade-in">
+        <span>design your</span>
+        <h1>Unique Experience</h1>
+      </div>
+      <section class="container fade-in">
+        <div>
+          <p>
+            Please complete this form with the details of your dream trip. As
+            Evolution Travel affiliates, we will analyze the best options on the
+            market and send you a personalized proposal without obligation.
+          </p>
         </div>
-        <section class="container fade-in" style="max-width: 900px;">
-            <div style="text-align: center; margin-bottom: 3rem;">
-                <p style="font-size: 1.1rem;">Please complete this form with the details of your dream trip. As Evolution Travel affiliates, we will analyze the best options on the market and send you a personalized proposal without obligation.</p>
+        <div class="form-container">
+          <form
+            class="quote-form"
+            action="https://formsubmit.co/ap.signature.travel@outlook.com"
+            method="post"
+            enctype="multipart/form-data"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New quote request | AP Signature Travel"
+            />
+            <input type="hidden" name="_template" value="table" />
+            <input
+              type="hidden"
+              name="_next"
+              value="https://www.apsignaturetravel.com/quote-en.html?sent=1"
+            />
+            <input
+              type="text"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              class="honeypot"
+              aria-hidden="true"
+            />
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="destination">Desired Destination *</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Destination"
+                  required
+                  minlength="2"
+                  maxlength="100"
+                  autocomplete="country-name"
+                  id="destination"
+                />
+              </div>
+              <div class="form-group">
+                <label for="date">Approximate Dates *</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Dates"
+                  placeholder="E.g. Mid-July 2027"
+                  required
+                  minlength="4"
+                  maxlength="80"
+                  id="date"
+                />
+              </div>
             </div>
-            <div class="form-container">
-                <form class="quote-form" action="https://formsubmit.co/ap.signature.travel@outlook.com" method="post" enctype="multipart/form-data" novalidate>
-                    <input type="hidden" name="_subject" value="New quote request | AP Signature Travel">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_next" value="https://www.apsignaturetravel.com/quote-en.html?sent=1">
-                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Desired Destination *</label>
-                            <input type="text" class="form-control" name="Destination" required minlength="2" maxlength="100" autocomplete="country-name">
-                        </div>
-                        <div class="form-group">
-                            <label>Approximate Dates *</label>
-                            <input type="text" class="form-control" name="Dates" placeholder="E.g. Mid-July 2027" required minlength="4" maxlength="80">
-                        </div>
-                    </div>
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Number of Travelers * (Adults and Children)</label>
-                            <input type="number" class="form-control" name="Travelers" required min="1" max="30" placeholder="E.g. 2" inputmode="numeric">
-                        </div>
-                        <div class="form-group">
-                            <label>Approximate Budget (USD)</label>
-                            <input type="text" class="form-control" name="Budget" placeholder="E.g. $2000 - $3000 total">
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email for your proposal *</label>
-                        <input id="email" type="email" class="form-control" name="Email" required maxlength="160" autocomplete="email" placeholder="your-email@example.com">
-                    </div>
-                    <div class="grid-2" style="gap: 2rem;">
-                        <div class="form-group">
-                            <label>Flight Preferences</label>
-                            <select class="form-control" name="Flight">
-                                <option>Economy Class</option>
-                                <option>Premium Economy</option>
-                                <option>Business Class</option>
-                                <option>First Class</option>
-                                <option>No flights required (Hotel/Tours only)</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label>Hotel / Accommodation Preferences</label>
-                            <select class="form-control" name="Accommodation">
-                                <option>All-Inclusive Resort</option>
-                                <option>Boutique / Romantic Hotel</option>
-                                <option>4/5 Star Hotel (Central)</option>
-                                <option>Family Apartment / Villa</option>
-                                <option>Cruise</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group" style="display: flex; align-items: center; gap: 10px; margin-bottom: 2.5rem; background: var(--white); padding: 1rem; border-radius: 3px; border-left: 3px solid var(--accent); box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
-                        <input type="checkbox" name="CarRental" value="Yes" style="width: 20px; height: 20px; cursor: pointer;">
-                        <label style="margin:0; font-weight: 600; cursor: pointer;">I want to include a car rental quote at the destination.</label>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label>Attach images or reference documents</label>
-                        <input type="file" class="form-control" name="Attachment" accept="image/*,.pdf,.doc,.docx" style="background: var(--white); padding: 0.5rem;">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label>Reason for Trip and Additional Details</label>
-                        <textarea class="form-control" name="Comments" placeholder="Tell us more: Is it a honeymoon, anniversary, relaxation trip, or adventure? Do you have any dietary restrictions or special mobility requirements?"></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">SEND QUOTE REQUEST</button>
-                </form>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="travelers"
+                  >Number of Travelers * (Adults and Children)</label
+                ><input
+                  type="number"
+                  class="form-control"
+                  name="Travelers"
+                  required
+                  min="1"
+                  max="30"
+                  placeholder="E.g. 2"
+                  inputmode="numeric"
+                  id="travelers"
+                />
+              </div>
+              <div class="form-group">
+                <label for="budget">Approximate Budget (USD)</label
+                ><input
+                  type="text"
+                  class="form-control"
+                  name="Budget"
+                  placeholder="E.g. $2000 - $3000 total"
+                  id="budget"
+                />
+              </div>
             </div>
-        </section>
+            <div class="form-group">
+              <label for="email">Email for your proposal *</label
+              ><input
+                id="email"
+                type="email"
+                class="form-control"
+                name="Email"
+                required
+                maxlength="160"
+                autocomplete="email"
+                placeholder="your-email@example.com"
+              />
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="flight">Flight Preferences</label
+                ><select class="form-control" name="Flight" id="flight">
+                  <option>Economy Class</option>
+                  <option>Premium Economy</option>
+                  <option>Business Class</option>
+                  <option>First Class</option>
+                  <option>No flights required (Hotel/Tours only)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="accommodation"
+                  >Hotel / Accommodation Preferences</label
+                ><select
+                  class="form-control"
+                  name="Accommodation"
+                  id="accommodation"
+                >
+                  <option>All-Inclusive Resort</option>
+                  <option>Boutique / Romantic Hotel</option>
+                  <option>4/5 Star Hotel (Central)</option>
+                  <option>Family Apartment / Villa</option>
+                  <option>Cruise</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group checkbox-group">
+              <input
+                type="checkbox"
+                name="CarRental"
+                value="Yes"
+                id="car-rental"
+              /><label for="car-rental"
+                >I want to include a car rental quote at the destination.</label
+              >
+            </div>
 
-    <footer class="fade-in">
-        <div class="footer-info">
-            <h3>AP Signature Travel</h3>
-            <p>Independent agents affiliated with Evolution Travel.<br>Designing global experiences with local and personalized attention.</p>
-            <br>
-            <p>Inquiries: <a href="mailto:ap.signature.travel@outlook.com">ap.signature.travel@outlook.com</a></p>
-            <p>WhatsApp: <a href="https://wa.me/50672289170" target="_blank">+506 7228-9170</a></p>
+            <div class="form-group">
+              <label for="attachment"
+                >Attach images or reference documents</label
+              ><input
+                type="file"
+                class="form-control"
+                name="Attachment"
+                accept="image/*,.pdf,.doc,.docx"
+                id="attachment"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="comments"
+                >Reason for Trip and Additional Details</label
+              ><textarea
+                class="form-control"
+                name="Comments"
+                placeholder="Tell us more: Is it a honeymoon, anniversary, relaxation trip, or adventure? Do you have any dietary restrictions or special mobility requirements?"
+                id="comments"
+              ></textarea>
+            </div>
+            <button type="submit" class="submit-btn">SEND QUOTE REQUEST</button>
+          </form>
         </div>
-        <p style="font-size: 0.8rem; color: #777;">&copy; 2026 AP Signature Travel. All rights reserved.</p>
-        <div class="legal-links">
-            <a href="#">Privacy Policy</a> | 
-            <a href="#">Terms & Conditions</a> | 
-            <a href="#">Legal Notice</a>
-        </div>
+      </section>
+    </main>
+    <footer class="site-footer preserved-footer fade-in">
+      <div class="footer-info">
+        <h3>AP Signature Travel</h3>
+        <p>
+          Independent agents affiliated with Evolution Travel.<br />Designing
+          global experiences with local and personalized attention.
+        </p>
+        <br />
+        <p>
+          Inquiries:
+          <a href="mailto:ap.signature.travel@outlook.com"
+            >ap.signature.travel@outlook.com</a
+          >
+        </p>
+        <p>
+          WhatsApp:
+          <a
+            href="https://wa.me/50672289170"
+            target="_blank"
+            rel="noopener noreferrer"
+            >+506 7228-9170</a
+          >
+        </p>
+      </div>
+      <p>&copy; 2026 AP Signature Travel. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a> |
+        <a href="#">Legal Notice</a>
+      </div>
     </footer>
-    <a href="https://wa.me/50672289170" class="whatsapp-float" target="_blank" title="WhatsApp">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    <a
+      href="https://wa.me/50672289170"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      title="WhatsApp"
+    >
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp"
+      />
     </a>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
